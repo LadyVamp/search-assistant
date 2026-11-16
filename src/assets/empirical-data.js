@@ -1119,6 +1119,14 @@ const shopCategories = [
         description: 'ОСАГО',
     },
     {
+        bank: 'T-bank',
+        shop: 'doctorslon.ru',
+        category: 'Медицина',
+        mcc: '5047',
+        date: '16.11.26',
+        description: 'Доктор Слон',
+    },
+    {
         bank: 'Alfa | T-bank | Sber | Mkb | Ozon | Vtb',
         shop: 'Template',
         category: '',
