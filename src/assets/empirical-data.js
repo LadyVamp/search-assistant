@@ -1127,6 +1127,14 @@ const shopCategories = [
         description: 'Доктор Слон',
     },
     {
+        bank: 'Sber',
+        shop: 'kant.ru, но в операциях WMART Moscow Rus',
+        category: 'Оплата товаров и услуг',
+        mcc: '5999',
+        date: '30.11.26',
+        description: 'Оплата заказа на сайте Кант kant.ru. Это не спорттовары!',
+    },
+    {
         bank: 'Alfa | T-bank | Sber | Mkb | Ozon | Vtb',
         shop: 'Template',
         category: '',
